@@ -10,7 +10,7 @@
 5 DEĞİLSE: Ekrana "Hatalı şifre girdiniz, tekrar deneyiniz." yazdır. 
 6 ADIM 3'e GİT. 
 7 DUR.
-![Akış Diyagramı](akis.jpg)
+![Akış Diyagramı](akis.JPG)
 
 
 
